@@ -3,6 +3,10 @@
 Search and map health inspection scores for Austin-area restaurants, built from the City of Austin's open data
 ([Food Establishment Inspection Scores](https://data.austintexas.gov/d/ecmv-9xxi), dataset `ecmv-9xxi`).
 
+## Screenshots
+
+<img src="docs/screenshots/home.png" alt="Austin Food Scores map and search on desktop" width="640" />&nbsp;<img src="docs/screenshots/home-mobile.png" alt="Austin Food Scores map and search on mobile" width="180" />
+
 ## Run it
 
 Rebuild `site/data/*.json` from the latest city CSV with either pipeline. They produce the same data:
